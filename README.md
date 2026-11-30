@@ -2,6 +2,8 @@
 
 Interactive algorithm visualizer built with a **React (Vite)** client and a **Node/Express** API.
 
+**Live App:** https://algo-visualizer-gules-sigma.vercel.app
+
 ## Tech Stack
 - **Frontend (`client/`)**: React 19, Vite, React Router
 - **Backend (`server/`)**: Node.js, Express 5, CORS
@@ -47,3 +49,4 @@ By default, the client connects to `http://localhost:5001`. To override it local
 - **Backend (Render)**: Deployed from `server/` (`npm install` / `npm start`, health check `/api/health`) via [render.yaml](render.yaml).
   - Live API: `https://algovisualizer-lv8i.onrender.com`
 - **Frontend (Vercel)**: Deployed from `client/` (`npm run build`, output `dist`) with SPA fallback in [client/vercel.json](client/vercel.json) and `VITE_API_URL` set to the Render API URL.
+  - Live App: https://algo-visualizer-gules-sigma.vercel.app
